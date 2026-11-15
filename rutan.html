@@ -175,6 +175,14 @@
 			margin-bottom: 10px;
 		}
 
+		  .circle {
+		    margin: auto;
+			width: 20px;
+		    height: 20px;
+		    background-color: #FFFFFF;
+		    border-radius: 50%;
+		  }
+		
 		.c_titel{
 			font-family: legaff;
 			line-height: 0.95;
@@ -298,6 +306,8 @@
 					if(isMobile){new_html += `<div class = "post_mobile">`;}
 					else{new_html += `<div class = "post">`;}
 
+					new_html += `<div class="circle"></div>`
+					
 					var titel = ""
 					var signatur = ""
 					var text = ""
