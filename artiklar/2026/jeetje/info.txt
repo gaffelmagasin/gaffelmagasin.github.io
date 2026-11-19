@@ -1,0 +1,6 @@
+<titel>Jeetje! Joost Klein.</titel>
+<ingress>"Ett par svarta skor i läder eller fejkläder, det kvittar egentligen, den moderna kalceologiska vetenskapen har gjort sådana distinktioner meningslösa, även om de senare “andas sämre”."</ingress>
+<skribent>Nils Hagberg</skribent>
+<fotograf>Wikimedia</fotograf>
+<porträtt>nils_spg</porträtt>
+<datum>19 november 2026</datum>
