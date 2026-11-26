@@ -1,0 +1,6 @@
+<titel>Koll(ationering): Utan ljus</titel>
+<ingress>"Gaffel Magasins ständige och ende utsände i Stockholm Sin City har visst hamnat rätt in i en indiebands låttext" Del ett av Agnes Engströms tredje eller fjärde serie</ingress>
+<skribent>Agnes Engström</skribent>
+<porträtt>agnes_spg</porträtt>
+<fotograf>F: Agnes Engström.</fotograf>
+<datum>26 november 2026</datum>
